@@ -1,0 +1,188 @@
+/* External CSS: اكتب الستايل هنا */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.promo{
+  display: none;
+}
+.site-header{
+  display: inline-block;
+  background-color: #0f172a;
+  width: 100%;
+  height: 55px;
+}
+.site-header .brand img{
+  margin-left: 35px;
+  width: 120px;
+  height: 35px;
+  margin-top: 9px;
+}
+.brand{
+  width: 35%;
+  height: 10px;
+}
+.main-nav li{
+  display: inline-block;
+  margin-left: 20px;
+}
+.main-nav{
+  display: inline-block;
+  width: 23%;
+  margin-left: 76%;
+  margin-top: 7px;
+}
+a{
+  text-decoration: none;
+  text-decoration-line: none;
+  color: white;
+}
+.hero{
+  height: 100vh;
+  background-image:linear-gradient(rgba(0,0,0,0.5)) ,url("images/hero.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: scroll;
+  width: 100%;
+  text-align: center;
+  color: white;
+  padding-top: 20%; 
+}
+.accent{
+  color: #38bdf8;
+}
+h1{
+  width: 100%;
+  text-align: center;
+  font-size: 3em;
+  padding-bottom: 25px;
+}
+#tagline{
+  width: 100%;
+  text-align: center;
+  font-weight: lighter;
+  padding-bottom: 30px;
+  padding-left:35% ;
+  padding-right: 35%;
+}
+.btn{
+  background-color:  #38bdf8  ;
+  border-radius: 5px;
+  border: none;
+  color: black;
+  padding: 10px 25px;
+  margin-right:10px;
+}
+.btn-outline{
+  border: solid 1px white;
+  border-radius: 5px;
+  color: white;
+  background-color:rgba(255, 255, 255, 0);
+}
+.features{
+  background-color:#f8fafc;
+  padding-top: 40px;
+  width: 100%;
+  text-align: center;
+  height: 60vh;
+}
+h2{
+  font-size: 40px;
+  padding-bottom: 10px;
+}
+.section-sub{
+  margin-bottom: 25px;
+}
+.container{
+  width: 100%;
+}
+.card-1{
+  background-color: white;
+  width: 18%;
+  text-align: left;
+  display: inline-block;
+  border-top: solid 3px #6366f1;
+  border-radius: 5px;
+  padding: 32px 23px 33px;
+  margin-right: 25px;
+}
+.card-2{
+  background-color: white;
+  text-align: left;
+  width: 18%;
+  display: inline-block;
+  border-top: solid 3px #38bdf8 ;
+  border-radius: 5px;
+  padding: 31px 20px 33px;
+  margin-right: 25px;
+}
+.card-3{
+  background-color: white;
+  width: 18%;
+  text-align: left;
+  display: inline-block;
+  border-top: solid 3px #ff6363;
+  border-radius: 5px;
+  padding: 31px 23px 33px;
+}
+.num{
+  font-weight: bold;
+  color: #6366f1;
+}
+h3{
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.skills{
+  width: 100%;
+  text-align: center;
+  height: 35vh;
+  padding-top: 50px;
+}
+.skills li{
+  display: inline-block;
+  text-decoration: none;
+  border:solid 1px #6366f1;
+  background-color: #e1e1f7;
+  border-radius: 20px;
+  color: #6366f1;
+  padding: 10px 15px;
+  margin-top: 20px;
+  margin-left: 5px;
+  font-weight: bold;
+}
+.ghost{
+  visibility: hidden;
+}
+.cta{
+  height: 40vh;
+  width: 100%;
+  background-image: linear-gradient(to right,rgb(16, 79, 225),rgb(86, 181, 244));
+  text-align: center;
+  color: white;
+  padding-top: 55px;
+}
+.cta h2{
+  font-size: 2em;
+}
+.btn-light{
+  border-radius: 10px;
+  background-color: white;
+  padding: 15px 35px;
+  color: #6366f1;
+  font-weight:bold ;
+}
+.cta p{
+  padding-bottom: 40px;
+}
+.site-footer{
+  background-color:#0f172aeb;
+  height: 10vh;
+  color: #9fa8b4;
+  text-align: center;
+  padding-top: 28px;
+}
